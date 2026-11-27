@@ -12,7 +12,7 @@ fn tak(cos: &str) -> f64 {
     inp
         .trim()
         .parse::<f64>()
-        .expect("Cannot convert to u32")
+        .expect("Cannot convert to f64")
 }
 
 fn main() {
@@ -31,7 +31,7 @@ fn main() {
 
         io::stdin()
             .read_line(&mut wybor)
-            .expect("Blad");
+            .expect("Nie mozna zczytac linii");
 
         let wybor: f64 = match wybor.trim().parse() {
             Ok(liczba) => liczba,
